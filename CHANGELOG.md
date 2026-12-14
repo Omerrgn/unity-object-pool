@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.1 (not released yet)
+## 1.1.1 (2026-12-14)
 
 - The sample scene has its own GUID. It used to have the same one as the `SampleScene` that Unity's project templates create, so importing the sample into a project that still had that scene logged a GUID conflict and Unity gave the sample scene a new GUID.
 
