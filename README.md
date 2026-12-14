@@ -32,7 +32,7 @@ In Unity, open **Window → Package Manager**, click the **+** button, choose **
 https://github.com/Omerrgn/unity-object-pool.git?path=/Packages/com.omerrgn.objectpool
 ```
 
-Unity installs only the pool itself, not the rest of this repository. To stay on a particular version, append its tag to the address, for example `#v1.1.0`.
+Unity installs only the pool itself, not the rest of this repository. To stay on a particular version, append its tag to the address, for example `#v1.1.1`.
 
 If you prefer the classic import window, download `ObjectPool-<version>.unitypackage` from the [Releases](https://github.com/Omerrgn/unity-object-pool/releases) page and double-click it, or use **Assets → Import Package → Custom Package**. It puts the pool and the sample under `Assets/ObjectPool`. Use either this or the Package Manager, not both, or the same scripts end up in the project twice.
 

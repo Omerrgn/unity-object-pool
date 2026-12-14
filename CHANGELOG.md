@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (not released yet)
+
+- The sample scene has its own GUID. It used to have the same one as the `SampleScene` that Unity's project templates create, so importing the sample into a project that still had that scene logged a GUID conflict and Unity gave the sample scene a new GUID.
+
 ## 1.1.0 (2026-11-17)
 
 - The pool is now a Unity package, `com.omerrgn.objectpool`. Install it from the Package Manager with the git URL in the README instead of copying files.
